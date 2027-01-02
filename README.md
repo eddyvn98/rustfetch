@@ -2,12 +2,21 @@
 
 > **A lightweight desktop download manager built in Rust + Tauri v2 with a companion Firefox HLS extension — 5.6 MB standalone binary, ~30 MB idle RAM, 8 parallel range streams, and zero-loss `.part` resume.**
 
+[![CI](https://github.com/eddyvn98/rustfetch/actions/workflows/ci.yml/badge.svg)](https://github.com/eddyvn98/rustfetch/actions/workflows/ci.yml)
 ![Rust](https://img.shields.io/badge/Rust-Edition%202024-orange?logo=rust)
 ![Tauri](https://img.shields.io/badge/Tauri-v2-24C8DB?logo=tauri&logoColor=white)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2B-0078D6?logo=windows&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-10B981)
+[![License: MIT](https://img.shields.io/badge/License-MIT-10B981)](LICENSE)
 
-🎬 **Demo Video (54s walkthrough — Extension → IPC → 8-chunk engine → Recovery):** [Watch on YouTube Shorts](https://youtube.com/shorts/u46MHXwBcuQ)
+Demo Video (54s walkthrough — Extension → IPC → 8-chunk engine → Recovery): **[Watch on YouTube Shorts](https://youtube.com/shorts/u46MHXwBcuQ)** · Portfolio: **[thanhtu.vivutrade.io.vn](https://thanhtu.vivutrade.io.vn/)**
+
+---
+
+## Screenshot
+
+<p align="center">
+  <img src="https://thanhtu.vivutrade.io.vn/img/rustfetch-real.jpg" width="760" alt="RustFetch desktop download manager UI" />
+</p>
 
 ---
 
@@ -99,5 +108,10 @@ Release binary outputs to `src-tauri/target/release/rustfetch.exe`.
 
 ---
 
+## Related Repositories
+- [**hyperos-plus**](https://github.com/eddyvn98/hyperos-plus) — Privacy-first Kotlin Compose Dynamic Island (`0` Internet / `0` Accessibility, CI green).
+- [**mcp-local-first-ai-assistant**](https://github.com/eddyvn98/mcp-local-first-ai-assistant) — Local-first TypeScript MCP memory server (`Qdrant` + local JSON, CI green).
+- [**mimi-architecture**](https://github.com/eddyvn98/mimi-architecture) — Architecture & payment-safety spec for Mimi (no-root Android AI agent).
+
 ## License
-Released under the [MIT License](LICENSE). Built by [Tú Thanh (`eddyvn98`)](https://github.com/eddyvn98).
+Released under the [MIT License](LICENSE). Built by [Tu Thanh (`eddyvn98`)](https://github.com/eddyvn98).
